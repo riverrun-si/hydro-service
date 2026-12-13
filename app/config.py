@@ -6,3 +6,6 @@ DATABASE_URL = os.getenv(
 )
 
 GAUGE_IDS = set(os.getenv("GAUGE_IDS", "8060,8080,3420,3660,6020,4820").split(","))
+
+POLL_INTERVAL_SECONDS = int(os.getenv("POLL_INTERVAL_SECONDS", "1800"))
+
